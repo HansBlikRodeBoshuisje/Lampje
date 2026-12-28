@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Lampje</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pagina">
+    <h1>Lampje</h1>
+    <button id="lampje" type="button" class="lamp" aria-pressed="false" aria-label="Klik om het lampje aan of uit te zetten">
+      <svg viewBox="0 0 100 170" width="120" height="204" aria-hidden="true" focusable="false">
+        <line x1="50" y1="0" x2="50" y2="34" stroke="#6b7280" stroke-width="4"/>
+        <path d="M28 72 L40 34 H60 L72 72 Z" fill="#9ca3af"/>
+        <circle class="glow" cx="50" cy="92" r="34" fill="#fbbf24" opacity="0"/>
+        <circle class="bulb" cx="50" cy="88" r="14" fill="#d1d5db"/>
+        <rect x="42" y="102" width="16" height="10" rx="3" fill="#9ca3af"/>
+      </svg>
+    </button>
+    <p id="status" role="status">Lampje is uit</p>
+    <div class="knoppen">
+      <button id="knop-aan" type="button">Aan</button>
+      <button id="knop-uit" type="button">Uit</button>
+    </div>
+  </main>
+  <script src="lampje.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
